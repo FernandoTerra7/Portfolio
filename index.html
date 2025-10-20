@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando Terra - Desenvolvedor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>Fernando Terra</h1>
+                <span class="nav-subtitle">Estudante em Desenvolvimento de Sistemas</span> 
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Início</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#skills" class="nav-link">Habilidades</a></li>
+                <li><a href="#projects" class="nav-link">Projetos</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+
+            <button id="alterar-tema" class="alterar-tema" aria-label="Alternar tema">
+                <span class="icone-tema">🐻</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Olá, eu sou <span class="highlight">Fernando Terra</span></h2>
+                <p class="hero-subtitle">Estudante em Desenvolvimento de Sistemas</p>
+                <p class="hero-description">
+                    Gosto de trabalhar com tecnologia e desenvolvimento web, criando sites usando <strong>Python</strong>, <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong> e <strong>MySQL</strong>.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Ver Projetos</a>
+                    <a href="#contact" class="btn btn-secondary">Entre em Contato</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-placeholder"> 
+                    <img src="eu.png" style="width: 25.5rem; height: 25.5rem; border-radius: 100%;" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">Sobre mim</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Meu nome é <strong>Fernando Terra</strong> e sou um Aprendiz de Desenvolvimento de Sistemas com foco de aderir conhecimentos, funcionais e responsivas. 
+                        Tenho estudado linguagens e ferramentas essenciais para o desenvolvimento front-end e back-end.</p>
+
+                        <p>Durante minha aprendizagem, concluí cursos práticos de <strong>HTML</strong>, <strong>CSS</strong> e <strong>JavaScript</strong>, que me permitiram criar páginas bem estruturadas, interativas e otimizadas. 
+                        Além disso, estudei <strong>Python</strong> e <strong>MySQL</strong>, que ampliaram meu conhecimento em lógica de programação e banco de dados.</p>
+
+                        <p>Meu objetivo é continuar evoluindo como desenvolvedor, aplicando o que aprendo em projetos reais e buscando sempre novas tecnologias para aprimorar minhas habilidades.</p>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Projetos criados</span> 
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">7</span>
+                        <span class="stat-label">Meses de estudos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">Habilidades</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">APIs</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Ferramentas</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">       
+            <div class="container">
+                <h2 class="section-title">Meus projetos</h2>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <img src="assets/Pokebola-pokeball-png-0.png" style="width:20%;" alt="">
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Pokedex</h3>
+                            <p>Plataforma completa com carrinho de compras, sistema de pagamento integrado
+                                e painel administrativo. Interface responsiva e otimizada para conversão.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project-link">
+                                <a href="https://fernandoterra7.github.io/Portfolio/" class="project-link" target="_blank">Ver Demo</a>
+                                <br>
+                                <a href="https://github.com/FernandoTerra7/Portfolio" class="project-link" target="_blank">Ver código</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <img src="assets/pngtree-login-illustration-web-computer-photo-image_64173.jpg" style="width:20%;" alt="">
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Tela-Login</h3>
+                            <p>Plataforma completa com carrinho de compras, sistema de pagamento integrado
+                                e painel administrativo. Interface responsiva e otimizada para conversão.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project-link">
+                                <a href="https://fernandoterra7.github.io/tela-login/" class="project-link" target="_blank">Ver Demo</a>
+                                <br>
+                                <a href="https://github.com/FernandoTerra7/tela-login" class="project-link" target="_blank">Ver código</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <img src="assets/MySQLlogo (1).png" style="width: 25%;" alt="">
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>App de Gerenciamento</h3>
+                            <p>Aplicação web para gerenciamento de tarefas e projetos com interface intuitiva, recursos avançados de colaboração e relatórios detalhados.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                            <div class="project-link">
+                                <a href="https://github.com/FernandoTerra7/SQL" class="project-link" target="_blank">Ver código</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>  
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experiência</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3> Frontend</h3>
+                        <h4>SENAI</h4>
+                        <span class="timeline-date"> 2025 - Presente </span>
+                        <p>Estudo de linguagem como: HTML5, CSS3 e JavaScript.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Backend</h3>
+                        <h4>SENAI</h4>
+                        <span class="timeline-date"> 2025 - Presente</span>
+                        <p>Estudo de linguagens como: Python e SQL.</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+        <section id="contact" class="contact">
+            <div class="contact-info">
+                <h3>Vamos trabalhar juntos!</h3>
+                <p>Aberto a oportunidades e colaborações em projetos de desenvolvimento web. Entre em contato comigo para conversarmos.</p>
+            </div>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <span class="contact-icon">📧</span>
+                    <a href="mailto:terrafernando6@hotmail.com">terrafernando6@hotmail.com</a>
+                </div>
+                <div class="contact-method">
+                    <span class="contact-icon"><img src="assets/Linkedin-símbolo.png" style="width: 2.2rem;" alt=""></span>
+                    <a href="#" target="_blank">LinkedIn</a>
+                </div>
+                <div class="contact-method">
+                    <span class="contact-icon"><img src="assets/GitHub-Symbol.png" style="width: 2rem;"></span>
+                    <a href="https://github.com/FernandoTerra7" target="_blank">GitHub</a>
+                </div>
+            </div>
+           
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Fernando Terra. Todos os direitos reservados.</p>
+    </footer>
+    <script>
+        const canvas = document.getElementById('fireworks');
+        const ctx = canvas.getContext('2d');
+        let fireworks = [];
+      
+        function resize() {
+          canvas.width = canvas.offsetWidth;
+          canvas.height = canvas.offsetHeight;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+      
+        function random(min, max) {
+          return Math.random() * (max - min) + min;
+        }
+      
+        function createFirework() {
+          const x = random(canvas.width * 0.2, canvas.width * 0.8);
+          const y = random(canvas.height * 0.2, canvas.height * 0.8);
+          const colors = ['#ffcc00', '#ffaa00', '#ff0066', '#00ccff', '#00ff99', '#ff3366'];
+          for (let i = 0; i < 50; i++) {
+            fireworks.push({
+              x, y,
+              angle: random(0, Math.PI * 2),
+              speed: random(1, 5),
+              radius: random(2, 4),
+              color: colors[Math.floor(random(0, colors.length))],
+              life: 100
+            });
+          }
+        }
+      
+        function drawFireworks() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          fireworks.forEach((p, i) => {
+            p.x += Math.cos(p.angle) * p.speed;
+            p.y += Math.sin(p.angle) * p.speed;
+            p.life -= 2;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+            ctx.fillStyle = p.color;
+            ctx.globalAlpha = Math.max(p.life / 100, 0);
+            ctx.fill();
+            if (p.life <= 0) fireworks.splice(i, 1);
+          });
+        }
+      
+        function loop() {
+          if (Math.random() < 0.05) createFirework();
+          drawFireworks();
+          requestAnimationFrame(loop);
+        }
+      
+        loop();
+      </script>
+      
+</body>
+</html>
